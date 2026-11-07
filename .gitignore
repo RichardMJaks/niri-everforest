@@ -13,6 +13,7 @@ state/noctalia/notification_history.json
 state/noctalia/recently_used.json
 state/noctalia/usage_counts.json
 state/noctalia/state.toml
+state/noctalia/screen_recorder/gpu-screen-recorder.log
 state/noctalia/plugins/sources/
 state/noctalia/plugins/data/tadomika_ari/w-engine/
 state/noctalia/plugins/data/kenn/keybind-cheatsheet/bindings-cache.json
@@ -21,4 +22,5 @@ niri/monitor.kdl
 niri/monitor.kdl.bkp
 niri/monitor.kdl.bak
 nvim/lua/matugen.lua
-
+steam/matugen.css
+niri/displays.kdl
