@@ -1,0 +1,9 @@
+// System Required Autostarts
+spawn-at-startup "udiskie"
+spawn-at-startup "hyprpolkitagent"
+spawn-sh-at-startup "noctalia"
+
+// Applications
+spawn-at-startup "librewolf"
+spawn-at-startup "vesktop"
+spawn-at-startup "steam"

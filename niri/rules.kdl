@@ -1,0 +1,36 @@
+// Hide notifications in screencast
+layer-rule {
+    match namespace="^noctalia-notification$"
+    block-out-from "screencast"
+}
+layer-rule {
+    match namespace="^noctalia-notification$"
+    block-out-from "screen-capture"
+}
+
+// Default to floating
+window-rule {
+    match app-id=r#"librewolf$"# title="^Picture-in-Picture$"
+    match app-id=r#"keepassxc$"#
+    open-floating true
+}
+
+// Ensure kitty's background is actually see-through
+window-rule {
+   match app-id="kitty"
+   draw-border-with-background false
+   open-maximized false
+}
+
+window-rule {
+    match app-id=r#"^org\.keepassxc\.KeePassXC$"#
+
+    block-out-from "screen-capture"
+    // Use this instead if you want them visible on third-party screenshot tools.
+    // block-out-from "screencast"
+}
+
+window-rule {
+    geometry-corner-radius 4
+    clip-to-geometry true
+}
