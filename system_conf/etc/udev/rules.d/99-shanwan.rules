@@ -1,0 +1,2 @@
+
+ACTION!="remove", SUBSYSTEM=="input", KERNEL=="event*", ATTRS{idVendor}=="2563", ATTRS{idProduct}=="0526", ENV{ID_INPUT_JOYSTICK}=="1", SYMLINK+="input/shanwan", TAG+="systemd", ENV{SYSTEMD_WANTS}+="shanwan-xboxdrv.service"
